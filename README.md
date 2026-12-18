@@ -7,7 +7,7 @@
   <br>
 </div>
 
-[\[🚀 Quick Start\]](#quick-start-with-Falcon) [\[📖 Paper\]](https://arxiv.org/abs/2503.11070) [\[📹 Demo\]](#Demonstration)
+[\[🚀 Quick Start\]](#quick-start-with-Falcon) [\[📖 Paper\]](https://arxiv.org/abs/2503.11070) [\[📹 Demo\]](#Demonstration) [\[📦 Dataset (Part 1)\]](https://www.modelscope.cn/datasets/TianHuiLab/Falcon-Instruct) [\[📦 Dataset (Part 2)\]](https://www.modelscope.cn/datasets/TianHuiLab/Falcon-Instruct-1)
 
 
 
@@ -41,8 +41,8 @@ Here we provide some demonstrations of Falcon on several remote sensing image in
 
 ## News 🚀🚀🚀
 
-<!-- - `2025/03/15`: The Falcon_SFT dataset has been released. -->
-
+- `2026/12/18`: The Falcon_SFT dataset has been released. Download it on ModelScope: [Falcon-Instruct](https://www.modelscope.cn/datasets/TianHuiLab/Falcon-Instruct) and [Falcon-Instruct-1](https://www.modelscope.cn/datasets/TianHuiLab/Falcon-Instruct-1).
+- `2026/12/16`: Our paper has been accepted by TPAMI.
 - `2024/11/27`: Falcon has been released. The model checkpoints is now available on HuggingFace & modelscope, and both training / evaluation scripts are open-sourced. The Falcon_SFT dataset is coming soon!
 
 
