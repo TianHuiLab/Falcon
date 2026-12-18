@@ -330,19 +330,19 @@ If you find this project useful in your research, please consider cite:
 **Preprint (arXiv 2025):**
 ```BibTeX
 @article{yao2025falcon,
-  title={Falcon: A Remote Sensing Vision-Language Foundation Model},
-  author={kelu, Yao and Nuo, Xu and Rong, Yang and Yingying, Xu and Zhuoyan, Gao and Titinunt, Kitrungrotsakul and yi, Ren and Pu, Zhang and Jin, Wang and Ning, Wei and Chao, Li},
-  journal={arXiv preprint arXiv:2503.11070},
-  year={2025}
+  title   = {Falcon: A Remote Sensing Vision-Language Foundation Model},
+  author  = {Yao, Kelu and Xu, Nuo and Yang, Rong and Xu, Yingying and Gao, Zhuoyan and Kitrungrotsakul, Titinunt and Ren, Yi and Zhang, Pu and Wang, Jin and Wei, Ning and Li, Chao},
+  journal = {arXiv preprint arXiv:2503.11070},
+  year    = {2025}
 }
 ```
 **Published version (TPAMI 2027):**
 ```BibTeX
 @article{yao2027falcon,
-  title={Falcon-Instruct: Towards Universal, Multi-Granularity Visual Instruction Tuning for Remote Sensing},
-  author={Kelu Yao, Nuo Xu, Xiangyang Miao, Shanji Liu, Yingying Xu, Zhuoyan Gao, Rong Yang, Jin Wang, Jiannan Wu, Jiafei Wu, Junxiao Xue, Xiaogang Xu, and Chao Li},
-  journal={IEEE Transactions on Pattern Analysis and Machine Intelligence},
-  year={2027}
+  title   = {Falcon-Instruct: Towards Universal, Multi-Granularity Visual Instruction Tuning for Remote Sensing},
+  author  = {Yao, Kelu and Xu, Nuo and Miao, Xiangyang and Liu, Shanji and Xu, Yingying and Gao, Zhuoyan and Yang, Rong and Wang, Jin and Wu, Jiannan and Wu, Jiafei and Xue, Junxiao and Xu, Xiaogang and Li, Chao},
+  journal = {IEEE Transactions on Pattern Analysis and Machine Intelligence},
+  year    = {2027}
 }
 ```
 
