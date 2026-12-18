@@ -1,18 +1,19 @@
 <div align="center">
 
-# <img width="60" alt="image" src="assets/falcon.png"> Falcon-Instruct: Towards Universal, Multi-Granularity Visual Instruction Tuning for Remote Sensing
+  <h1 style="margin: 0;">
+    <img width="36" alt="image" src="assets/falcon.png"
+         style="height: 1em; width: auto; vertical-align: -0.55em; margin-right: 8px;">Falcon-Instruct: Towards Universal, Multi-Granularity Visual Instruction Tuning for Remote Sensing
+  </h1>
 
 <div align="center">
-  <img width="500" alt="image" src="assets/tianhui.png">
-  <br>
+  <a href="#quick-start-with-Falcon">[🚀 Quick Start]</a>
+  <a href="https://arxiv.org/abs/2503.11070">[📖 Paper]</a>
+  <a href="#Demonstration">[📹 Demo]</a>
+  <a href="https://www.modelscope.cn/datasets/TianHuiLab/Falcon-Instruct">[📦 Dataset (Part 1)]</a>
+  <a href="https://www.modelscope.cn/datasets/TianHuiLab/Falcon-Instruct-1">[📦 Dataset (Part 2)]</a>
 </div>
 
-[\[🚀 Quick Start\]](#quick-start-with-Falcon) [\[📖 Paper\]](https://arxiv.org/abs/2503.11070) [\[📹 Demo\]](#Demonstration) [\[📦 Dataset (Part 1)\]](https://www.modelscope.cn/datasets/TianHuiLab/Falcon-Instruct) [\[📦 Dataset (Part 2)\]](https://www.modelscope.cn/datasets/TianHuiLab/Falcon-Instruct-1)
-
-
-
-
-![opencompass](assets/radar_graph.png)
+  <img src="assets/radar_graph.png" alt="opencompass">
 
 </div>
 
