@@ -1,6 +1,6 @@
 <div align="center">
 
-# <img width="60" alt="image" src="assets/falcon.png"> Falcon: A Remote Sensing Vision-Language Foundation Model
+# <img width="60" alt="image" src="assets/falcon.png"> Falcon-Instruct: Towards Universal, Multi-Granularity Visual Instruction Tuning for Remote Sensing
 
 <div align="center">
   <img width="500" alt="image" src="assets/tianhui.png">
@@ -324,12 +324,22 @@ This project is released under the [MIT license](LICENSE). Parts of this project
 
 If you find this project useful in your research, please consider cite:
 
+**Preprint (arXiv 2025):**
 ```BibTeX
 @article{yao2025falcon,
   title={Falcon: A Remote Sensing Vision-Language Foundation Model},
   author={kelu, Yao and Nuo, Xu and Rong, Yang and Yingying, Xu and Zhuoyan, Gao and Titinunt, Kitrungrotsakul and yi, Ren and Pu, Zhang and Jin, Wang and Ning, Wei and Chao, Li},
   journal={arXiv preprint arXiv:2503.11070},
   year={2025}
+}
+```
+**Published version (TPAMI 2027):**
+```BibTeX
+@article{yao2027falcon,
+  title={Falcon-Instruct: Towards Universal, Multi-Granularity Visual Instruction Tuning for Remote Sensing},
+  author={Kelu Yao, Nuo Xu, Xiangyang Miao, Shanji Liu, Yingying Xu, Zhuoyan Gao, Rong Yang, Jin Wang, Jiannan Wu, Jiafei Wu, Junxiao Xue, Xiaogang Xu, and Chao Li},
+  journal={IEEE Transactions on Pattern Analysis and Machine Intelligence},
+  year={2027}
 }
 ```
 
