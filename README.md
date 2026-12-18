@@ -13,7 +13,9 @@
   <a href="https://www.modelscope.cn/datasets/TianHuiLab/Falcon-Instruct-1">[📦 Dataset (Part 2)]</a>
 </div>
 
-  <img src="assets/radar_graph.png" alt="opencompass">
+<br>
+
+  <img src="assets/radar_graph.png?v=20260318" alt="opencompass" width="700">
 
 </div>
 
